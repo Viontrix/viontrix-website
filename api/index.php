@@ -6,8 +6,9 @@ header('Content-Type: application/json; charset=utf-8');
 header('Cache-Control: no-store');
 header('X-Content-Type-Options: nosniff');
 
-$cfgFile = dirname(__DIR__, 2) . '/vx-config.php';
-if (!is_file($cfgFile)) { out(['ok' => false, 'err' => 'not_configured'], 503); }
+$cfgFile = '';
+foreach ([2, 3] as $up) { $f = dirname(__DIR__, $up) . '/vx-config.php'; if (is_file($f)) { $cfgFile = $f; break; } }
+if ($cfgFile === '') { out(['ok' => false, 'err' => 'not_configured'], 503); }
 $CFG = require $cfgFile;
 
 session_name('vxs');
