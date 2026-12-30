@@ -1,0 +1,42 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg id="Layer_1" data-name="Layer 1" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 500 500">
+  <defs>
+    <style>
+      .cls-1 {
+        fill: #70a1d6;
+      }
+
+      .cls-2 {
+        fill: #2dbaa4;
+      }
+
+      .cls-3 {
+        fill: #fff;
+        stroke: #1b4584;
+        stroke-miterlimit: 10;
+        stroke-width: 3px;
+      }
+
+      .cls-4 {
+        fill: #1b4584;
+      }
+    </style>
+  </defs>
+  <circle class="cls-3" cx="250" cy="250" r="229.77"/>
+  <g>
+    <rect class="cls-4" x="23.51" y="208.22" width="315.47" height="85.5" rx="42.75" ry="42.75" transform="translate(331.74 -19.57) rotate(64.92)"/>
+    <g>
+      <g>
+        <rect class="cls-1" x="263.31" y="244.58" width="17.63" height="57.49" rx="8.82" ry="8.82" transform="translate(141.08 -89.42) rotate(25.01)"/>
+        <rect class="cls-4" x="303.46" y="133.59" width="17.63" height="107.34" rx="8.82" ry="8.82" transform="translate(108.46 -114.47) rotate(25.01)"/>
+        <rect class="cls-1" x="303.37" y="248.16" width="17.63" height="33.34" rx="8.82" ry="8.82" transform="translate(141.24 -107.16) rotate(25.01)"/>
+        <rect class="cls-1" x="287.86" y="289.25" width="17.63" height="17.63" rx="8.82" ry="8.82" transform="translate(153.84 -97.48) rotate(25.01)"/>
+        <rect class="cls-4" x="336.39" y="148.15" width="17.63" height="91.8" rx="8.82" ry="8.82" transform="translate(114.41 -127.76) rotate(25.01)"/>
+        <rect class="cls-1" x="325.97" y="272.99" width="17.63" height="41.55" rx="8.82" ry="8.82" transform="translate(155.6 -114) rotate(25.01)"/>
+        <rect class="cls-2" x="303.2" y="316.74" width="17.63" height="51.67" rx="8.82" ry="8.82" transform="translate(174.1 -99.79) rotate(25.01)"/>
+        <rect class="cls-4" x="360.51" y="166.07" width="17.63" height="107.34" rx="8.82" ry="8.82" transform="translate(127.54 -135.54) rotate(25.01)"/>
+      </g>
+      <path class="cls-4" d="M388.34,106.9c-21.12-11.27-47.43-1.87-57.55,19.83l-17.74,38.03c-5.76,12.34-4.85,26.15,1.2,37.34.23.42.84.4,1.05-.04l.57-1.22c1.59-3.42,5.46-5.36,9.05-4.2,4.29,1.38,6.28,6.18,4.44,10.14l-3.74,8.03c-.12.25-.04.55.18.72,2.25,1.69,4.69,3.2,7.34,4.43,2.65,1.24,5.37,2.14,8.11,2.78.27.06.55-.08.66-.33l11.49-24.62c1.59-3.42,5.46-5.36,9.05-4.2,4.29,1.38,6.28,6.18,4.44,10.14l-8.59,18.41c-.2.43.18.92.64.83,12.46-2.56,23.62-10.73,29.38-23.07l18.09-38.78c9.34-20.02,1.2-43.91-18.07-54.19Z"/>
+    </g>
+  </g>
+</svg>
